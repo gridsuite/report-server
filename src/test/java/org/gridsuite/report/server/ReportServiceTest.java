@@ -8,7 +8,7 @@ package org.gridsuite.report.server;
 
 import com.powsybl.commons.report.ReportNode;
 import com.powsybl.commons.report.TypedValue;
-import com.vladmihalcea.sql.SQLStatementCountValidator;
+import io.hypersistence.utils.jdbc.validator.SQLStatementCountValidator;
 import org.gridsuite.report.server.entities.ReportNodeEntity;
 import org.gridsuite.report.server.error.ReportException;
 import org.gridsuite.report.server.repositories.ReportNodeRepository;
